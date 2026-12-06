@@ -103,7 +103,7 @@
     "jest-runtime@npm:30.5.2/glob": "^14.0.2",
     "joi@npm:^17.2.1": "^17.13.9",
     "react-native-builder-bob@npm:0.41.0/glob": "^14.0.2",
-    "react-native-builder-bob@npm:0.43.0/glob": "^14.0.2",
+    "react-native-builder-bob@npm:0.43.2/glob": "^14.0.2",
     "test-exclude@npm:7.0.2/glob": "^14.0.2",
     "test-exclude@npm:7.0.2/minimatch": "^11.0.1"
   },
